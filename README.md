@@ -10,14 +10,12 @@ MyriadArt360 is a responsive art gallery website, in French, built with HTML, CS
 
 </div>
 
-It was designed as a clean and accessible platform to explore visual art online.
-
 ## Features
 
-- **Spend time with Van Gogh.** The exhibition page shows 17 of his works with their dates.
-- **Look closer.** Four paintings get their own analysis page: *Guernica*, *La femme au chapeau*, *La récolte des foins* and *Nighthawks*.
-- **Browse the gallery.** Works from Vermeer to street art, each with its artist and year.
-- **Nothing to build.** Static pages with a Bootstrap 5 layout that adapts to the screen.
+- **Spend time with Van Gogh** - an exhibition of 17 of his works, with their dates.
+- **Look closer** - *Guernica*, *Nighthawks* and two more paintings get their own analysis.
+- **Wander the gallery** - from Vermeer to street art, each work with artist and year.
+- **Nothing to build** - open the page, and the layout adapts to your screen.
 
 ## Get started
 
